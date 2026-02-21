@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "KEigzXrQlbaFJTovPqxnWRgVYtU9YNvg8vu1doWTc2M=",
+  "Source": "UserService",
+  "BasePath": "_content/UserService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "UserService\\wwwroot",
+      "Source": "UserService",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\BookStore-main\\userservice\\wwwroot\\",
+      "BasePath": "_content/UserService",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\User\\Downloads\\BookStore-main\\userservice\\wwwroot\\avatars\\6_639070239345805658.png",
+      "SourceId": "UserService",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\BookStore-main\\userservice\\wwwroot\\",
+      "BasePath": "_content/UserService",
+      "RelativePath": "avatars/6_639070239345805658.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\avatars\\6_639070239345805658.png"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Downloads\\BookStore-main\\userservice\\wwwroot\\book-photos\\1\\4488dad4-4638-4ed3-8757-597819fe8b26.png",
+      "SourceId": "UserService",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\BookStore-main\\userservice\\wwwroot\\",
+      "BasePath": "_content/UserService",
+      "RelativePath": "book-photos/1/4488dad4-4638-4ed3-8757-597819fe8b26.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\book-photos\\1\\4488dad4-4638-4ed3-8757-597819fe8b26.png"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Downloads\\BookStore-main\\userservice\\wwwroot\\book-photos\\1\\8b0d4d0e-733c-47ef-9708-537d32230a2f.png",
+      "SourceId": "UserService",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\BookStore-main\\userservice\\wwwroot\\",
+      "BasePath": "_content/UserService",
+      "RelativePath": "book-photos/1/8b0d4d0e-733c-47ef-9708-537d32230a2f.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\book-photos\\1\\8b0d4d0e-733c-47ef-9708-537d32230a2f.png"
+    }
+  ]
+}
